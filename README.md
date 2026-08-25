@@ -1,4 +1,6 @@
-# DevOps Capstone Template
+# devops-capstone-project
+
+This capstone project develops a production-ready customer account microservice for an e-commerce platform. The Flask REST API supports creating, reading, updating, deleting, and listing customer accounts, with automated testing, containerization, and Kubernetes deployment.
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-green.svg)](https://shields.io/)
