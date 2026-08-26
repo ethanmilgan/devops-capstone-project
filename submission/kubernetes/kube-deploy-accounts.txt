@@ -1,0 +1,19 @@
+$ oc get all -l app=accounts
+NAME                            READY   STATUS    RESTARTS   AGE
+pod/accounts-5d468ff95f-8mqhk   1/1     Running   0          5m18s
+pod/accounts-5d468ff95f-pb6cd   1/1     Running   0          5m31s
+pod/accounts-5d468ff95f-s65kj   1/1     Running   0          5m12s
+
+NAME               TYPE       CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE
+service/accounts   NodePort   172.30.72.6   <none>        8080:31593/TCP   11m
+
+NAME                       READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/accounts   3/3     3            3           11m
+
+NAME                                  DESIRED   CURRENT   READY   AGE
+replicaset.apps/accounts-587c576476   0         0         0       11m
+replicaset.apps/accounts-5d468ff95f   3         3         3       5m32s
+replicaset.apps/accounts-86d447bdc    0         0         0       9m15s
+
+NAME                                HOST/PORT                                                     PATH   SERVICES   PORT   TERMINATION   WILDCARD
+route.route.openshift.io/accounts   accounts-ethanmilgan-dev.apps.rm3.7wse.p1.openshiftapps.com          accounts   8080   edge          None

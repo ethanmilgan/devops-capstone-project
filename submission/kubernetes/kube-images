@@ -1,0 +1,14 @@
+IMAGE                                                                                  ID             DISK USAGE   CONTENT SIZE   EXTRA
+accounts:latest                                                                        5374bd8527b4        312MB         69.7MB
+ci-cd-final-project:dev                                                                8f5c487c252b        288MB         72.8MB
+guestbook:v1                                                                           777fa2690f27        112MB         30.8MB
+kindest/node@sha256:3489c7674813ba5d8b1a9977baea8a6e553784dab7b84759d1014dbd78f7ebd5   3489c7674813       1.31GB          383MB
+postgres:16                                                                            f992505e18f1        641MB          166MB   U
+postgres:16-alpine                                                                     cf78e76683b9        420MB          117MB   U
+postgres:alpine                                                                        d3e1620b530c        433MB          121MB   U
+python:3.9-slim                                                                        2d97f6910b16        185MB         47.2MB   U
+tdd-bdd-final-project:bdd                                                              35f3661eff3f        1.8GB          478MB
+tdd-bdd-final-project:dev                                                              0e3223db99dc        762MB          192MB
+us.icr.io/ethan-milgan-guestbook/accounts:1                                            5374bd8527b4        312MB         69.7MB
+us.icr.io/ethan-milgan-guestbook/guestbook:v1                                          777fa2690f27        112MB         30.8MB
+us.icr.io/ethan-milgan-guestbook/guestbook:v2                                          a6c20e458ee0        112MB         30.8MB
