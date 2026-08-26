@@ -104,6 +104,11 @@ class TestAccountService(TestCase):
             "strict-origin-when-cross-origin",
         )
 
+    def test_cors_headers(self):
+        """It should return the expected CORS headers"""
+        response = self.client.get("/", environ_overrides=HTTPS_ENVIRON)
+        self.assertEqual(response.headers.get("Access-Control-Allow-Origin"), "*")
+
     def test_create_account(self):
         """It should Create a new Account"""
         account = AccountFactory()
