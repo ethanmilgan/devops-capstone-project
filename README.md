@@ -1,5 +1,8 @@
 # devops-capstone-project
 
+![Build Status](https://github.com/ethanmilgan/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
+
+
 This capstone project develops a production-ready customer account microservice for an e-commerce platform. The Flask REST API supports creating, reading, updating, deleting, and listing customer accounts, with automated testing, containerization, and Kubernetes deployment.
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
